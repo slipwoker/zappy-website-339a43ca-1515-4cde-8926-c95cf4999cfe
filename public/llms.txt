@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+בית עולמים מעניקים שירותי קבורה ולוויה בישראל עם מסירות, כבוד ורגישות מלאה. אנו לצדכם בכל שלב — מהרגע הראשון ועד האחרון. פנו אלינו עכשיו.
+
+### שירותים
+https://example.com/services
+גלו את מגוון שירותי הקבורה והלוויה של בית עולמים — טיפול מלא, תכנון קבורה מראש לגיל השלישי, וליווי אישי בכל שלב. שקיפות מלאה, ללא הפתעות.
+
+### אודות
+https://example.com/about
+בית עולמים היא חברה קדישא המובילה בישראל, מונעת מערכים של כבוד, אמונה ומקצועיות. למדו על הייעוד שלנו ומדוע משפחות בוחרות בנו בשעת הצורך.
+
+### צור קשר
+https://example.com/contact
+זקוקים לסיוע דחוף או לייעוץ על תכנון קבורה מראש? צוות בית עולמים זמין עבורכם עשרים וארבע שעות ביממה, שבעה ימים בשבוע. אל תהססו — פנו אלינו עכשיו.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
